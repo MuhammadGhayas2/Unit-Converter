@@ -8,6 +8,7 @@ let value;
 convertBtn.addEventListener('click', function () {
     value = Number(inputEl.value);
     if (value) {
+        inputEl.value=""
         length(value);
         liters(value)
         mass(value)
