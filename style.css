@@ -30,6 +30,10 @@ body {
   margin-bottom: 20px;
   border-radius: 20px;
 }
+#input-el::placeholder{
+  font-size: 8px;
+  color: white;
+}
 #input-el:focus {
   outline: none;
   border-color: white;
